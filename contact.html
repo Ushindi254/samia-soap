@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+  <title>SAMIA BAR SOAP COMPANY</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+  <section class="sub-header">
+    <nav>
+      <a href="index.html"><image src="images/treva.jpg"></image></a>
+      <div class="nav-links" id="navLinks">
+        <i class="fa fa-times" onclick="hideMenu()"></i>
+
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="course.html">PRODUCTS</a></li>
+          <li><a href="blog.html">BLOG</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+
+        </ul>
+      </div>
+    
+      <i class="fa fa-bars" onclick="showMenu()"></i>
+
+    </nav>
+    <h1>Contact Us</h1>
+    
+  </section>
+
+  <!----------Contact Us------------>
+  <section class="location">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127672.24889061938!2d35.99645824004699!3d-0.3156398548935839!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x18298d90cf610bef%3A0xf2f21833bc7cc21a!2sNakuru!5e0!3m2!1sen!2ske!4v1761367506250!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+  </section>
+  <section class="contact-us">
+    <div class="row">
+      <div class="contact-col">
+        <div>
+            <i class="fa fa-home"></i>
+            <span>
+            <h5>Plot 45,Green Valley,Nakiuro,kenyu</h5>
+            <p>Mungweko,katapa</p>
+            </span>
+        </div>
+       <div>
+            <i class="fa fa-phone"></i>
+            <span>
+            <h5>+254 0117045895</h5>
+            <p>Monday to Sarturday,8AM to 6PM</p>
+            </span>
+        </div>
+         <div>
+            <i class="fa fa-envelope-o"></i>
+            <span>
+            <h5>philiptrevoh024@gmail.com</h5>
+            <p>Email us your Query</p>
+            </span>
+        </div>
+
+      </div>
+  <div class="contact-col">
+  <form action="form-handler.php" method="post">
+    <input type="text" name="name" placeholder="Enter Your Name" required>
+    <input type="text" name="email" placeholder="Enter Email Address" required>
+    <input type="text" name="message" placeholder="Enter Your Products" required>
+    <textarea  rows="8" placeholder="Messages" required></textarea>
+    <button type="submit" class="hero-btn red-btn">Send Message</button>
+
+  </form>
+      
+  </div>
+  </div>
+  </section>
+  
+  <!-----------Footer---------->
+
+  <section class="footer">
+    <h4>About Us</h4>
+    <p>We are located in Nakuru(our main branch) , Nairobi and Busia,we are dedicated to providing our customers with exceptional
+      service and products thst norish and care for your skin.<br>Our commitment to quality,sustainability and customers
+      satisfaction sets us apart,making us go-to choice for soap solutions in the region.
+    </p>
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+    <p>Made with <i class="fa fa-heart-o"></i>By TPL25-IT department(Samia company)</p>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!------javaScript for Toggle Menu------>
+  <script>
+
+    var navLinks= document.getElementById("navLinks");
+
+    function showMenu(){
+     navLinks.style.right = "0";
+     console.log("show menu clicked!");
+    }
+    function hideMenu(){
+     navLinks.style.right = "-260px";
+     console.log("hide menu clicked!");
+    }
+    
+  </script>
+
+
+</body>
+</body>
+</html>
